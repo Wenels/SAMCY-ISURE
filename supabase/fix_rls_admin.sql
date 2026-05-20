@@ -1,0 +1,3 @@
+-- ⚠️  DO NOT USE THIS FILE — it was replaced by fix_all_policies.sql
+-- This file opened admin tables to anonymous writes which is a security risk.
+-- Run fix_all_policies.sql instead.
